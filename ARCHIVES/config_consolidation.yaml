@@ -1,0 +1,38 @@
+# ============================================================
+# Config: ITCMD Consolidation Simples — Ceará
+# ============================================================
+
+uf: "MG"
+new_knn_nw_path: "consolidado"
+teoricos_path: "consolidado"
+
+tipologias:
+  - comercial_horizontal
+  - comercial_vertical
+  - apartamento
+  - casa
+  - terreno
+
+# Mesmos targets do run_knn_nw_simples
+targets:
+  - "preco_m2"
+  - "metragem"
+
+knn_ks: [1, 2, 5]
+
+# Região metropolitana de Fortaleza (CE)
+# Usado na lógica de agregação: metro OU >5 anúncios → inclui preco_m2_nw na média
+regiao_metro:
+  - "AQUIRAZ"
+  - "CAUCAIA"
+  - "CHOROZINHO"
+  - "EUSEBIO"
+  - "FORTALEZA"
+  - "GUAIUBA"
+  - "HORIZONTE"
+  - "ITAITINGA"
+  - "MARACANAU"
+  - "MARANGUAPE"
+  - "PACAJUS"
+  - "PACATUBA"
+  - "SAO GONCALO DO AMARANTE"
